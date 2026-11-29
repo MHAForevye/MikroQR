@@ -1,8 +1,8 @@
 // MikroQR servis çalışanı: çevrimdışı kullanım için. Sürümü değiştirince önbellek yenilenir.
-const VERSION = 'mikroqr-v3';
+const VERSION = 'mikroqr-v4';
 const ASSETS = [
   './', './index.html', './yerlestirici/index.html',
-  './lib/qrcode.js', './lib/qrcode_UTF8.js',
+  './lib/qrcode.js', './lib/qrcode_UTF8.js', './forevye-id.js', './forevye-subscriptions.js',
   './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'
 ];
 self.addEventListener('install', e => {

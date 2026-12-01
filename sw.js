@@ -1,5 +1,5 @@
 // MikroQR servis çalışanı: çevrimdışı kullanım için. Sürümü değiştirince önbellek yenilenir.
-const VERSION = 'mikroqr-v4';
+const VERSION = 'mikroqr-v5';
 const ASSETS = [
   './', './index.html', './yerlestirici/index.html',
   './lib/qrcode.js', './lib/qrcode_UTF8.js', './forevye-id.js', './forevye-subscriptions.js',
